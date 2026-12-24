@@ -1,8 +1,6 @@
 # Anton Pavlov
 
-**iOS Engineer** · Chicago, IL · [LinkedIn](https://www.linkedin.com/in/anton--pavlov/) · [Swift solutions](https://github.com/AntonPavloviOS/LeetCode-Swift)
-
-## About Me
+**iOS Engineer** · Chicago, IL · [LinkedIn](https://www.linkedin.com/in/anton--pavlov/) · **[Panlane](https://github.com/AntonPavloviOS/Panlane)** · [LeetCode Solutions](https://github.com/AntonPavloviOS/LeetCode-Swift)
 
 I’ve spent 5+ years building consumer apps in Swift. I’m especially interested in making everyday interactions faster, from finding a product in a screenshot to checking out with a saved wallet.
 
