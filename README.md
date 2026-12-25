@@ -1,6 +1,4 @@
-# Anton Pavlov
-
-<p><strong>iOS Engineer</strong> · Chicago, IL</p>
+## iOS Engineer
 
 <p>
   <a href="https://github.com/AntonPavloviOS/Panlane"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/Panlane-Dark.webp"><img src="assets/Panlane-Any.webp" width="26" height="26" align="absmiddle" alt=""></picture> Panlane</a>
@@ -10,22 +8,30 @@
   <a href="https://github.com/AntonPavloviOS/LeetCode-Swift"><img src="assets/leetcode.svg" width="26" height="26" align="absmiddle" alt=""> LeetCode Solutions</a>
 </p>
 
-I’ve spent 5+ years building consumer apps in Swift. I’m especially interested in making everyday interactions faster, from finding a product in a screenshot to checking out with a saved wallet.
+## About Me
 
-- **Ozon Fresh** · I built product bundles that keep discounts and prices in sync as shoppers update their cart.
-- **Wildberries** · I added OCR to visual search so shoppers could open a product page directly from a screenshot. I also built an on-device product detector with Core ML and YOLO.
-- **Take Charge** · I grouped nearby charging stations into map clusters to keep panning smooth in busy areas.
+I'm an iOS Engineer specializing in high-traffic consumer applications built with Swift, UIKit, and SwiftUI.
+
+My expertise includes large-scale e-commerce, payment integrations, scalable mobile architecture, performance optimization, and on-device machine learning.
+
+I focus on building reliable, maintainable, and accessible applications with a strong emphasis on code quality, automated testing, and user experience.
+
+Based in Chicago, IL. Authorized to work in the U.S. without sponsorship.
 
 ## iOS Tech Stack
 
 | Area | Technologies |
 | --- | --- |
-| Language & UI | Swift, UIKit, SwiftUI, Auto Layout |
+| Language & UI | Swift, UIKit, SwiftUI, Auto Layout, Observation |
 | Architecture | MVVM, VIPER, UDF, Coordinator, Dependency Injection |
-| Concurrency & Reactive | Swift Concurrency, GCD, RxSwift, RxCocoa |
+| Concurrency & Reactive | Swift Concurrency (async/await), GCD, RxSwift, RxCocoa |
 | Networking & Storage | REST APIs, WebSockets, Core Data, Realm, Keychain |
 | Machine Learning & Location | Core ML, Vision, MapKit, Core Location |
-| Testing & Delivery | XCTest, Snapshot Testing, Swift Package Manager, Tuist, GitLab CI, Jenkins, Fastlane |
+| Media & Graphics | AVFoundation, Core Media, PhotosUI |
+| Testing | Swift Testing, XCTest, Unit Testing, UI Testing, Snapshot Testing |
+| Code Quality | SwiftLint, Codecov |
+| Tools & CI/CD | Git, Swift Package Manager, Tuist, GitHub Actions, GitLab CI, Jenkins, Fastlane |
+| Engineering Practices | Performance Optimization, Accessibility, Localization, A/B Testing |
 
 ## GitHub Statistics
 
@@ -33,10 +39,6 @@ I’ve spent 5+ years building consumer apps in Swift. I’m especially interest
 
 ## LeetCode Statistics
 
-I solve problems in Swift and compare how different approaches affect runtime and memory usage. [Browse my solutions](https://github.com/AntonPavloviOS/LeetCode-Swift).
+I solve algorithmic problems in Swift, focusing on time complexity, memory efficiency, and different problem-solving approaches.
 
 [![LeetCode Statistics](https://leetcard.jacoblin.cool/Anton12011?theme=light,dark&ext=activity&font=Inter&border=0&radius=16)](https://leetcode.com/u/Anton12011/)
-
-## LinkedIn
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/anton--pavlov/) to talk about iOS development or iOS roles in Chicago or on remote teams across the US.
