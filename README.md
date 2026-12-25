@@ -1,6 +1,14 @@
 # Anton Pavlov
 
-**iOS Engineer** · Chicago, IL · [LinkedIn](https://www.linkedin.com/in/anton--pavlov/) · **[Panlane](https://github.com/AntonPavloviOS/Panlane)** · [LeetCode Solutions](https://github.com/AntonPavloviOS/LeetCode-Swift)
+<p><strong>iOS Engineer</strong> · Chicago, IL</p>
+
+<p>
+  <a href="https://github.com/AntonPavloviOS/Panlane"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/Panlane-Dark.webp"><img src="assets/Panlane-Any.webp" width="26" height="26" align="absmiddle" alt=""></picture> Panlane</a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/anton--pavlov/"><img src="assets/linkedin.svg" width="26" height="26" align="absmiddle" alt=""> LinkedIn</a>
+  &nbsp;
+  <a href="https://github.com/AntonPavloviOS/LeetCode-Swift"><img src="assets/leetcode.svg" width="26" height="26" align="absmiddle" alt=""> LeetCode Solutions</a>
+</p>
 
 I’ve spent 5+ years building consumer apps in Swift. I’m especially interested in making everyday interactions faster, from finding a product in a screenshot to checking out with a saved wallet.
 
