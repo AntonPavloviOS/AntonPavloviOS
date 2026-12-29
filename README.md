@@ -3,7 +3,7 @@
 <p>
   <a href="https://github.com/AntonPavloviOS/Panlane"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/Panlane-Dark.webp"><img src="assets/Panlane-Any.webp" width="26" height="26" align="absmiddle" alt=""></picture> Panlane</a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/anton--pavlov/"><img src="assets/linkedin.svg" width="26" height="26" align="absmiddle" alt=""> LinkedIn</a>
+  <a href="https://www.linkedin.com/in/anton--pavlov/"><img src="assets/linkedin-link.svg" height="32" align="absmiddle" alt="LinkedIn"></a>
   &nbsp;
   <a href="https://github.com/AntonPavloviOS/LeetCode-Swift"><img src="assets/leetcode.svg" width="26" height="26" align="absmiddle" alt=""> LeetCode Solutions</a>
 </p>
